@@ -1,11 +1,11 @@
 ---
 name: anti-ai-writing
-description: Use whenever writing, rewriting, or editing prose that a person will read as their own or publish (articles, posts, emails, docs, copy, summaries, Wikipedia text, edit summaries). Applies a checklist of known LLM-writing tells (generic significance padding, AI vocabulary, negative parallelisms, rule of three, hedging disclaimers, vague attributions, Markdown leakage, fake citations) so the output reads as specific, plain, human writing. Also use to audit a draft for AI tells. Source - Wikipedia:Signs of AI writing (WikiProject AI Cleanup).
+description: Use whenever writing, rewriting, or editing prose that a person will read as their own or publish (articles, posts, emails, docs, copy, summaries, Wikipedia text, edit summaries). Applies a checklist of known LLM-writing tells (generic significance padding, AI vocabulary, negative parallelisms, rule of three, hedging disclaimers, vague attributions, Markdown leakage, fake citations) so the output reads as specific, plain, human writing. Also use to audit a draft for AI tells. Sources - Wikipedia:Signs of AI writing (WikiProject AI Cleanup) plus editorial guides to AI slop (rhythm, openers, closers, em dashes).
 ---
 
 # Anti-AI writing: avoid AI writing signs
 
-Source: Wikipedia's field guide "Signs of AI writing" (WikiProject AI Cleanup), as read in December 2026. Its lists drift as models change. Treat the word lists as examples of a pattern, not a closed set.
+Main source: Wikipedia's field guide "Signs of AI writing" (WikiProject AI Cleanup), as read in December 2026. Rhythm, opener, closer and tone tells (section 3b) come from other editorial guides listed in `references/more-tells-from-the-web.md`. Those lists are informal and less rigorous than the Wikipedia page. Lists drift as models change. Treat the word lists as examples of a pattern, not a closed set.
 
 ## The core idea
 
@@ -82,11 +82,28 @@ Do not assume synonyms of these words are also bad. Context counts ("underscore"
 - Use straight quotes and apostrophes when the target venue uses them (curly quotes are a tell on Wikipedia).
 - Do not use section headings for short comments.
 
+## 3b. Rhythm, openers, closers, and tone (wider web sources)
+
+Full list with sources and caveats: `references/more-tells-from-the-web.md`. The ones to apply every time:
+
+- **Rhythm:** vary sentence and paragraph length. Avoid staccato fragments for drama ("Rankings vanished. The client called."), runs of one-line paragraphs, self-posed question and instant answer ("The result? Devastating."), and anaphora runs.
+- **Em dashes:** use sparingly. Heavy or stacked dashes are a commonly cited tell, though the evidence is mixed and humans use them too. Prefer commas, colons, or full stops.
+- **Openers:** no scene-setting ("In today's rapidly evolving…"), no throat-clearing ("Here's the thing", "Here's the kicker", "It turns out"), no restating the question, no meta-announcements ("Let's dive in", "In this section we'll…").
+- **Filler transitions:** cut "It's worth noting", "Importantly", "Notably", "That being said", "At its core", and stacked "Moreover… Furthermore…".
+- **Emphasis crutches:** cut "Let that sink in", "Make no mistake", "Full stop", "Here's what most people miss", and intensifiers like really, truly, incredibly, inherently, undeniably.
+- **Argument moves:** no reframe-as-revelation ("What if X isn't Y but Z?"), redemption arcs, reflexive both-sides ("While X is true, Y is also important"), "This matters because…", invented labels for ordinary ideas, or stakes inflation.
+- **Tone:** no flattering validation ("You're not wrong to feel that way"), customer-service sympathy, uniform enthusiasm, or performed candor ("I'll be honest").
+- **Closers:** no recap of the section, no "In conclusion / Ultimately", no uplifting or moralizing wrap-up, no "only time will tell", no engagement bait. End on the last useful fact.
+- **Specificity:** name the person, brand, number, or date. Cut unnamed proof ("top athletes", "studies show"), filler nouns (ecosystem, framework, dynamic), and stock business verbs (unlock, leverage, move the needle, lean into, seamless).
+- **Point of view:** include at least one concrete first-hand detail or a real stance. Hollow test: if deleting a sentence loses nothing, delete it.
+
 ## 4. Text addressed to the user left in the output
 
 Never leave in the deliverable: "Certainly!", "Of course!", "I hope this helps", "Here is a Wikipedia-style article", "Would you like me to…", "let me know", "verify before publishing", offers to help submit or post it, hidden prompt or instruction comments, bracket placeholders (`[Year]`, `[Founder Names]`, `(Add your URL here)`, `Evidence to be supplied`), date placeholders (`2025-XX-XX`), or URL placeholders (`example.com/source1`, `INSERT_SOURCE_URL`). Do not write "Reviewer note", "submission statement", or notability self-justification inside a draft.
 
 ## 5. Mechanics
+
+Read `references/more-tells-from-the-web.md` for the full rhythm, opener, closer, tone, and fiction lists (fiction has its own stock names and props).
 
 Read `references/wikipedia-and-citations.md` when the text is for Wikipedia or contains citations, or when you add edit summaries, talk-page comments, or user-page text.
 
@@ -104,7 +121,8 @@ Short version:
 4. Any hedging about sources or missing information inside the text? Move it to your message to the user.
 5. Any placeholder, preamble, or markup leakage? Remove.
 6. Are all sources real, opened, and attributed accurately?
-7. Read it aloud. If a sentence could be pasted into an article about a different subject, it is too generic. Rewrite it.
+7. Check rhythm and framing: count em dashes, one-line paragraphs, and fragment runs. Check the first and last sentences for throat-clearing, recaps, and uplift.
+8. Read it aloud. If a sentence could be pasted into an article about a different subject, it is too generic. Rewrite it.
 
 ## What not to do
 

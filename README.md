@@ -10,6 +10,7 @@ It covers:
 - Leftovers: chatbot preambles, placeholders, tracking parameters such as `utm_source=chatgpt.com`.
 - Citations: fabricated or unverifiable sources, bad DOIs and ISBNs.
 - Wikipedia extras (in `references/`): wikitext, edit summaries, talk-page comments, user pages.
+- Rhythm, openers, closers and tone (in `references/more-tells-from-the-web.md`): staccato fragments, em dashes, throat-clearing openers, reframe-as-revelation, flattering validation, recap closers, plus fiction-specific tells.
 
 The core rule is that the fix is never a word swap. Replace the generic claim with a specific fact, or cut the sentence.
 
@@ -32,6 +33,8 @@ Start a new Claude Code session. The skill loads when you ask Claude to write, r
 ## Source and license
 
 Based on Wikipedia's advice page [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) by WikiProject AI Cleanup, read in December 2026. That page changes often, and this skill is a paraphrased summary, not a mirror. Check the original for current guidance.
+
+Additional tells are paraphrased from public editorial guides, each listed with its URL in `references/more-tells-from-the-web.md`. Those lists are informal and not controlled studies, and they age quickly.
 
 Because it derives from Wikipedia content, this repository is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit: Wikipedia contributors, WikiProject AI Cleanup. Adapted and maintained by Madhav Kushwaha.
 
