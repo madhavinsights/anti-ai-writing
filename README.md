@@ -21,10 +21,17 @@ git clone https://github.com/madhavinsights/anti-ai-writing ~/.claude/skills/ant
 
 Start a new Claude Code session. The skill loads when you ask Claude to write, rewrite, or edit prose, or to check a draft for AI tells.
 
+## Author
+
+**Madhav Kushwaha**, SEO and digital marketing consultant based in Nepal (technical SEO, AI SEO, AEO and GEO). Trainer at ODcrU Academy and TechAxis Institute.
+
+- Website: [madhavkushwaha.com](https://madhavkushwaha.com)
+- Email: hi@madhavkushwaha.com
+
 ## Source and license
 
 Based on Wikipedia's advice page [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) by WikiProject AI Cleanup, read in December 2026. That page changes often, and this skill is a paraphrased summary, not a mirror. Check the original for current guidance.
 
-Because it derives from Wikipedia content, this repository is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit: Wikipedia contributors, WikiProject AI Cleanup.
+Because it derives from Wikipedia content, this repository is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit: Wikipedia contributors, WikiProject AI Cleanup. Adapted and maintained by Madhav Kushwaha.
 
 These signs are probabilistic. Humans use many of them too, and detectors have real error rates. Use this skill to write better, not to prove who wrote something.
