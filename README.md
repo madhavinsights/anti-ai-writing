@@ -1,4 +1,4 @@
-# no-ai-tells
+# anti-ai-writing
 
 A Claude Code skill that keeps writing specific, plain, and human. It encodes the known tells of LLM-written text so Claude avoids them when drafting or editing, and can audit an existing draft for them.
 
@@ -16,7 +16,7 @@ The core rule is that the fix is never a word swap. Replace the generic claim wi
 ## Install
 
 ```bash
-git clone https://github.com/madhavinsights/no-ai-tells ~/.claude/skills/no-ai-tells
+git clone https://github.com/madhavinsights/anti-ai-writing ~/.claude/skills/anti-ai-writing
 ```
 
 Start a new Claude Code session. The skill loads when you ask Claude to write, rewrite, or edit prose, or to check a draft for AI tells.
