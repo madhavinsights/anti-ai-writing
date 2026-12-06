@@ -1,9 +1,9 @@
 ---
-name: plain-prose
+name: no-ai-tells
 description: Use whenever writing, rewriting, or editing prose that a person will read as their own or publish (articles, posts, emails, docs, copy, summaries, Wikipedia text, edit summaries). Applies a checklist of known LLM-writing tells (generic significance padding, AI vocabulary, negative parallelisms, rule of three, hedging disclaimers, vague attributions, Markdown leakage, fake citations) so the output reads as specific, plain, human writing. Also use to audit a draft for AI tells. Source - Wikipedia:Signs of AI writing (WikiProject AI Cleanup).
 ---
 
-# Plain prose: avoid AI writing signs
+# No AI tells: avoid AI writing signs
 
 Source: Wikipedia's field guide "Signs of AI writing" (WikiProject AI Cleanup), as read in December 2026. Its lists drift as models change. Treat the word lists as examples of a pattern, not a closed set.
 
