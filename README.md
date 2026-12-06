@@ -26,6 +26,7 @@ Start a new Claude Code session. The skill loads when you ask Claude to write, r
 **Madhav Kushwaha**, SEO and digital marketing consultant based in Nepal (technical SEO, AI SEO, AEO and GEO). Trainer at ODcrU Academy and TechAxis Institute.
 
 - Website: [madhavkushwaha.com](https://madhavkushwaha.com)
+- CV and portfolio: [madhav.info.np](https://madhav.info.np)
 - Email: hi@madhavkushwaha.com
 
 ## Source and license
